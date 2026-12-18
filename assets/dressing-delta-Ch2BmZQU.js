@@ -1,0 +1,1 @@
+var e=new WeakMap,t=t=>{let n=e.get(t),r=n?.from.deref();return n&&r?{from:r,added:n.added,dropped:n.dropped}:void 0},n=(t,n)=>void e.set(t,{from:new WeakRef(n.from),added:n.added,dropped:n.dropped});export{n,t};

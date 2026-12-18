@@ -1,0 +1,1 @@
+var e=!1,t=new Set;function n(){return e}function r(e){return t.add(e),()=>void t.delete(e)}function i(n){if(n!==e){e=n,typeof document<`u`&&document.documentElement.classList.toggle(`lc-at-helm`,n);for(let e of[...t])try{e(n)}catch(e){console.error(`lights: an at-helm listener failed`,e)}}}export{r as n,i as r,n as t};
